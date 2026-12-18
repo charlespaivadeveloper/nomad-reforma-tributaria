@@ -1,0 +1,40 @@
+{
+  "name": "nomad-reforma-tributaria",
+  "version": "0.1.0",
+  "description": "SaaS para adaptação à Reforma Tributária Brasileira",
+  "productName": "NomadReforma",
+  "author": "NomadReforma",
+  "private": true,
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "build:pwa": "quasar build -m pwa",
+    "lint": "eslint --ext .js,.vue ./src",
+    "format": "prettier --write \"**/*.{js,vue,scss,html,json,md}\" --ignore-path .gitignore"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.16.14",
+    "@supabase/supabase-js": "^2.46.2",
+    "apexcharts": "^5.10.0",
+    "quasar": "^2.17.4",
+    "vue3-apexcharts": "^1.8.0"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^2.0.9",
+    "eslint": "^8.57.0",
+    "eslint-plugin-vue": "^9.33.0",
+    "sass": "^1.82.0"
+  },
+  "browserslist": [
+    "last 10 Chrome versions",
+    "last 10 Firefox versions",
+    "last 4 Edge versions",
+    "last 7 Safari versions",
+    "last 6 Android versions",
+    "last 8 iOS versions"
+  ],
+  "engines": {
+    "node": ">=20.11.1",
+    "npm": ">= 6.13.4"
+  }
+}

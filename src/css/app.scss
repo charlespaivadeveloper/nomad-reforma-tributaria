@@ -1,0 +1,58 @@
+// Quasar SCSS variables override (must be before quasar import)
+// https://quasar.dev/style/sass-scss-variables
+
+// App custom styles
+
+.text-money {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.card-resultado {
+  border-radius: 12px;
+  transition: box-shadow 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  }
+}
+
+.aliquota-badge {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.banner-hero {
+  background: linear-gradient(135deg, #1565C0 0%, #0D47A1 60%, #1A237E 100%);
+  min-height: 400px;
+}
+
+.feature-card {
+  border-left: 4px solid;
+  border-radius: 8px;
+}
+
+.table-transicao th {
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #666;
+}
+
+.ano-atual {
+  background: rgba(21, 101, 192, 0.08);
+  font-weight: 600;
+}
+
+.chip-aumento {
+  background: #FFEBEE;
+  color: #C62828;
+}
+
+.chip-reducao {
+  background: #E8F5E9;
+  color: #1B5E20;
+}
