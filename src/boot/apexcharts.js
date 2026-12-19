@@ -1,6 +1,1 @@
-import { boot } from '#q-app/wrappers'
-import VueApexCharts from 'vue3-apexcharts'
-
-export default boot(({ app }) => {
-  app.component('apexchart', VueApexCharts)
-})
+// ApexCharts is imported directly in SimuladorPage.vue via script setup
